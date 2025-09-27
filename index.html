@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruby Browser Terminal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Ruby Browser Terminal (Ruby.wasm)</h1>
+            <div class="status" id="status">Loading Ruby.wasm...</div>
+        </div>
+        <div class="terminal" id="terminal">
+            <div class="output" id="output"></div>
+            <div class="input-line" id="input-line" style="display: none;">
+                <span class="prompt" id="prompt">irb(main):001:0> </span>
+                <input type="text" id="input" autocomplete="off" spellcheck="false">
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        Made with ❤️ for Ruby by <a href="https://www.linkedin.com/in/suryateja222/" target="_blank" rel="noopener noreferrer">Surya</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@ruby/3.4-wasm-wasi@2.7.1/dist/browser.script.iife.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
